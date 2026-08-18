@@ -1,8 +1,8 @@
 import pandas as pd
 
 # Veri setlerini içeri aktarıyoruz
-df_meta = pd.read_csv(r'C:\Users\Kurtu\OneDrive\Masaüstü\tekrarpy\proje1\dataset\meta_ads_ham.csv')
-df_ads = pd.read_csv(r'C:\Users\Kurtu\OneDrive\Masaüstü\tekrarpy\proje1\dataset\google_ads_ham.csv')
+df_meta = pd.read_csv(r'proje\dataset\meta_ads_ham.csv')
+df_ads = pd.read_csv(r'proje\dataset\google_ads_ham.csv')
 
 # İki tabloyu birleştirebilmek için Meta verisindeki kolonları Google Ads yapısına uyarlıyoruz
 df_meta.rename(columns={
